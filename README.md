@@ -1,6 +1,6 @@
 # Correctover CCS Security Scanner - GitHub Action
 
-[**Commercial verification engagements — USD 8,000–15,000, court-ready dossier**](https://dshcorrectover.github.io/correctover-recovery-admission/services.html) · [**Independent audit & conformance**](https://dshcorrectover.github.io/correctover-recovery-admission/services.html)
+[**Commercial verification engagements — court-ready dossier**](https://dshcorrectover.github.io/correctover-recovery-admission/services.html) · [**Independent audit & conformance**](https://dshcorrectover.github.io/correctover-recovery-admission/services.html)
 
 > Scan MCP configuration files for security vulnerabilities in CI
 
